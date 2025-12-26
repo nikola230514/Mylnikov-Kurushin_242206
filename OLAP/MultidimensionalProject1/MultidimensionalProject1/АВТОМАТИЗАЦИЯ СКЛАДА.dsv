@@ -1,0 +1,301 @@
+﻿<DataSourceView xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="aa14bc10-0849-47f3-8dbb-5563993a231b" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+  <ID>АВТОМАТИЗАЦИЯ СКЛАДА</ID>
+  <Name>АВТОМАТИЗАЦИЯ СКЛАДА</Name>
+  <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+  <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+  <Annotations>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowFriendlyNames</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:CurrentLayout</Name>
+      <Value>_ALL_TABLES_</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:SchemaRestriction</Name>
+      <Value></Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:RetrieveRelationships</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:Layouts</Name>
+      <Value>
+        <Layouts xmlns="">
+          <Diagram>
+            <Name>_ALL_TABLES_</Name>
+            <DiagramLayout />
+            <ShowRelationshipNames>False</ShowRelationshipNames>
+            <UseDiagramDefaultLayout>True</UseDiagramDefaultLayout>
+            <DiagramViewPortLeft>0</DiagramViewPortLeft>
+            <DiagramViewPortTop>0</DiagramViewPortTop>
+            <DiagramBoundingLeft>0</DiagramBoundingLeft>
+            <DiagramBoundingTop>0</DiagramBoundingTop>
+            <DiagramZoom>100</DiagramZoom>
+          </Diagram>
+        </Layouts>
+      </Value>
+    </Annotation>
+  </Annotations>
+  <DataSourceID>АВТОМАТИЗАЦИЯ СКЛАДА 1</DataSourceID>
+  <Schema>
+    <xs:schema id="АВТОМАТИЗАЦИЯ_x0020_СКЛАДА" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop">
+      <xs:element name="АВТОМАТИЗАЦИЯ_x0020_СКЛАДА" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:design-time-name="eb8ccc79-09d8-4688-8d95-c7e0bcbb3c54">
+        <xs:complexType>
+          <xs:choice minOccurs="0" maxOccurs="unbounded">
+            <xs:element name="dbo_Должность" msprop:design-time-name="f5a270fd-e22a-45fd-87cd-8e8702070a00" msprop:DbTableName="Должность" msprop:FriendlyName="Должность" msprop:DbSchemaName="dbo" msprop:TableType="Table">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="Должность_ID" msdata:ReadOnly="true" msdata:AutoIncrement="true" msprop:design-time-name="372f8276-358c-49a9-b829-90ff9a946c10" msprop:DbColumnName="Должность_ID" msprop:FriendlyName="Должность_ID" type="xs:int" />
+                  <xs:element name="Наименование" msprop:design-time-name="3a0a934f-3d27-44d6-8c9b-976822e11af4" msprop:DbColumnName="Наименование" msprop:FriendlyName="Наименование">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="50" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_Заказ" msprop:design-time-name="411de553-af99-4e31-a61a-fa462573df92" msprop:DbTableName="Заказ" msprop:FriendlyName="Заказ" msprop:DbSchemaName="dbo" msprop:TableType="Table">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="ID_Заказа" msdata:ReadOnly="true" msdata:AutoIncrement="true" msprop:design-time-name="b4c39abe-26b7-4f23-84c0-10de91e86edd" msprop:DbColumnName="ID_Заказа" msprop:FriendlyName="ID_Заказа" type="xs:int" />
+                  <xs:element name="Дата_Заказа" msprop:design-time-name="87bd7379-921d-4835-8221-727a2a7278f1" msprop:DbColumnName="Дата_Заказа" msprop:FriendlyName="Дата_Заказа" type="xs:dateTime" />
+                  <xs:element name="Тип_Операции" msprop:design-time-name="710ef904-756a-48b2-84e3-a2e069b8ab3e" msprop:DbColumnName="Тип_Операции" msprop:FriendlyName="Тип_Операции">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="50" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="ID_Контрагента" msprop:design-time-name="d329e73c-0763-46f2-943b-2c9212a52008" msprop:DbColumnName="ID_Контрагента" msprop:FriendlyName="ID_Контрагента" type="xs:int" />
+                  <xs:element name="ID_склада" msprop:design-time-name="f46ff468-29c0-428a-9676-d05ba5b2b972" msprop:DbColumnName="ID_склада" msprop:FriendlyName="ID_склада" type="xs:int" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_Контрагент" msprop:design-time-name="edfa9b1a-40fe-401a-9f5d-37d3516b7062" msprop:DbTableName="Контрагент" msprop:FriendlyName="Контрагент" msprop:DbSchemaName="dbo" msprop:TableType="Table">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="ID_Контрагента" msdata:ReadOnly="true" msdata:AutoIncrement="true" msprop:design-time-name="ba1498b5-991a-4e1f-aa21-4d8e19929ebc" msprop:DbColumnName="ID_Контрагента" msprop:FriendlyName="ID_Контрагента" type="xs:int" />
+                  <xs:element name="Поставщик_Клиент" msprop:design-time-name="e4e2a239-52aa-40b7-a2d3-31cbdcabd1a5" msprop:DbColumnName="Поставщик_Клиент" msprop:FriendlyName="Поставщик_Клиент">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="50" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="Контактные_данные" msprop:design-time-name="6686bb37-8076-407b-bbe1-12959e5e991f" msprop:DbColumnName="Контактные_данные" msprop:FriendlyName="Контактные_данные">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="100" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_Остаток" msprop:design-time-name="19ab21b9-4326-4a86-9717-65c83240078f" msprop:DbTableName="Остаток" msprop:FriendlyName="Остаток" msprop:DbSchemaName="dbo" msprop:TableType="Table">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="ID_остатка" msdata:ReadOnly="true" msdata:AutoIncrement="true" msprop:design-time-name="336b6194-0e24-4c87-8021-4765767c9cfe" msprop:DbColumnName="ID_остатка" msprop:FriendlyName="ID_остатка" type="xs:int" />
+                  <xs:element name="Количество" msprop:design-time-name="4f4399e1-1afb-4dce-9b91-e23f87c3c14c" msprop:DbColumnName="Количество" msprop:FriendlyName="Количество" type="xs:int" />
+                  <xs:element name="ID_склада" msprop:design-time-name="3817edc7-7cb8-41e5-8116-8b2c05696677" msprop:DbColumnName="ID_склада" msprop:FriendlyName="ID_склада" type="xs:int" />
+                  <xs:element name="ID_товара" msprop:design-time-name="4e65d181-f1ba-42a1-a9c4-b329de0bab4a" msprop:DbColumnName="ID_товара" msprop:FriendlyName="ID_товара" type="xs:int" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_Позиция_Заказа" msprop:design-time-name="cfa58c30-9497-451b-9321-191fade17a23" msprop:DbTableName="Позиция_Заказа" msprop:FriendlyName="Позиция_Заказа" msprop:DbSchemaName="dbo" msprop:TableType="Table">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="ID_Позиции" msdata:ReadOnly="true" msdata:AutoIncrement="true" msprop:design-time-name="8f698078-6649-431c-bcb6-67171c0674d9" msprop:DbColumnName="ID_Позиции" msprop:FriendlyName="ID_Позиции" type="xs:int" />
+                  <xs:element name="Количество" msprop:design-time-name="4d1e7312-afb8-4dd3-90f3-58799bffaf9e" msprop:DbColumnName="Количество" msprop:FriendlyName="Количество" type="xs:int" />
+                  <xs:element name="Цена_продажи" msprop:design-time-name="08a4c6fb-9dc5-4ebf-bf3d-e99580f6fd59" msprop:DbColumnName="Цена_продажи" msprop:FriendlyName="Цена_продажи" type="xs:decimal" />
+                  <xs:element name="ID_Заказа" msprop:design-time-name="bd82f4c4-597d-4365-b3cd-ffa4ad10d588" msprop:DbColumnName="ID_Заказа" msprop:FriendlyName="ID_Заказа" type="xs:int" />
+                  <xs:element name="ID_товара" msprop:design-time-name="2ac840d8-970e-4f9e-b9bc-2cef9d01459b" msprop:DbColumnName="ID_товара" msprop:FriendlyName="ID_товара" type="xs:int" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_Склад" msprop:design-time-name="31f260d2-85d3-48ef-ac70-51013a32a5fd" msprop:DbTableName="Склад" msprop:FriendlyName="Склад" msprop:DbSchemaName="dbo" msprop:TableType="Table">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="ID_склада" msdata:ReadOnly="true" msdata:AutoIncrement="true" msprop:design-time-name="d2731976-db01-4f43-bf52-24b5f1c8a7c7" msprop:DbColumnName="ID_склада" msprop:FriendlyName="ID_склада" type="xs:int" />
+                  <xs:element name="Адрес" msprop:design-time-name="6882853a-17e1-48fd-b7b8-9dc12c6c92c4" msprop:DbColumnName="Адрес" msprop:FriendlyName="Адрес">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="100" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="Ответственное_лицо" msprop:design-time-name="7c64d491-d919-40a8-9471-7abf4d8fec75" msprop:DbColumnName="Ответственное_лицо" msprop:FriendlyName="Ответственное_лицо" type="xs:int" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_Сотрудник" msprop:design-time-name="9ebdcb92-6648-4603-a72a-ec4587b77f15" msprop:DbTableName="Сотрудник" msprop:FriendlyName="Сотрудник" msprop:DbSchemaName="dbo" msprop:TableType="Table">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="Сотрудник_ID" msdata:ReadOnly="true" msdata:AutoIncrement="true" msprop:design-time-name="5748ec87-1fae-4d17-8bf2-ca142cc26e27" msprop:DbColumnName="Сотрудник_ID" msprop:FriendlyName="Сотрудник_ID" type="xs:int" />
+                  <xs:element name="ФИО" msprop:design-time-name="d053acdd-174d-4c48-a827-cde12a74a992" msprop:DbColumnName="ФИО" msprop:FriendlyName="ФИО">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="100" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="Должность_ID" msprop:design-time-name="86258110-f4a3-405f-88e1-bcf66a6bd703" msprop:DbColumnName="Должность_ID" msprop:FriendlyName="Должность_ID" type="xs:int" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_Товар" msprop:design-time-name="ddc8109a-b091-4d48-bdf1-7ae1a695a5f3" msprop:DbTableName="Товар" msprop:FriendlyName="Товар" msprop:DbSchemaName="dbo" msprop:TableType="Table">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="ID_товара" msdata:ReadOnly="true" msdata:AutoIncrement="true" msprop:design-time-name="47a44319-2793-48aa-a217-d921ae6b93af" msprop:DbColumnName="ID_товара" msprop:FriendlyName="ID_товара" type="xs:int" />
+                  <xs:element name="Наименование" msprop:design-time-name="d69f3b64-6577-4010-a923-8334b5ec3505" msprop:DbColumnName="Наименование" msprop:FriendlyName="Наименование">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="100" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="единица_измерения" msprop:design-time-name="e35758cc-d66e-4a13-b640-cbf0f09006d4" msprop:DbColumnName="единица_измерения" msprop:FriendlyName="единица_измерения">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="20" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="Цена_закупки" msprop:design-time-name="8f835512-394d-40ef-a677-41ced0d145fd" msprop:DbColumnName="Цена_закупки" msprop:FriendlyName="Цена_закупки" type="xs:decimal" />
+                  <xs:element name="Цена_продажи" msprop:design-time-name="2f17d5f9-ffe2-48ea-84a0-519a0c7a6260" msprop:DbColumnName="Цена_продажи" msprop:FriendlyName="Цена_продажи" type="xs:decimal" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_товарный_x0020_чек" msprop:design-time-name="674542e7-49ae-4311-a4e0-afda24a82b75" msprop:DbTableName="товарный чек" msprop:FriendlyName="товарный чек" msprop:DbSchemaName="dbo" msprop:TableType="View">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="Дата_Заказа" msprop:design-time-name="1fde9105-4d74-4106-84aa-aced469d335f" msprop:DbColumnName="Дата_Заказа" msprop:FriendlyName="Дата_Заказа" type="xs:dateTime" />
+                  <xs:element name="ID_Заказа" msprop:design-time-name="2b1c5924-6431-4564-8934-3641c546a063" msprop:DbColumnName="ID_Заказа" msprop:FriendlyName="ID_Заказа" type="xs:int" />
+                  <xs:element name="товарный_x0020_чек" msprop:design-time-name="769fa9a5-2fca-461b-a351-d7ee75f4b0fb" msprop:DbColumnName="товарный чек" msprop:FriendlyName="товарный чек">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="100" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="Цена_продажи" msprop:design-time-name="6f570fc4-38e2-4ea3-9671-1103d7297291" msprop:DbColumnName="Цена_продажи" msprop:FriendlyName="Цена_продажи" type="xs:decimal" />
+                  <xs:element name="Количество" msprop:design-time-name="5fd2901e-a813-4f1a-9e9a-9615cba99b72" msprop:DbColumnName="Количество" msprop:FriendlyName="Количество" type="xs:int" />
+                  <xs:element name="Адрес" msprop:design-time-name="4d14171b-8989-42ad-8e20-8961af9554f3" msprop:DbColumnName="Адрес" msprop:FriendlyName="Адрес">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="100" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="Наименование" msprop:design-time-name="e85ea4b5-98ff-4987-8485-a42e709e5e1f" msprop:DbColumnName="Наименование" msprop:FriendlyName="Наименование">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="100" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="единица_измерения" msprop:design-time-name="d9dfdb3d-97ac-45c8-8acc-c1979e44f247" msprop:DbColumnName="единица_измерения" msprop:FriendlyName="единица_измерения">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="20" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="ФИО" msprop:design-time-name="0ae64983-b562-4ea5-85d5-e9a4cc42703c" msprop:DbColumnName="ФИО" msprop:FriendlyName="ФИО">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="100" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="Expr1" msprop:design-time-name="c60ee186-022c-437d-9490-e1b8b36153b6" msprop:DbColumnName="Expr1" msprop:FriendlyName="Expr1">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="50" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="ID_Контрагента" msprop:design-time-name="1a14b282-74ff-4f0f-a17b-16443fe51ec1" msprop:DbColumnName="ID_Контрагента" msprop:FriendlyName="ID_Контрагента" type="xs:int" />
+                  <xs:element name="ID_Позиции" msprop:design-time-name="400e4846-3caa-4d02-9531-43908916f75b" msprop:DbColumnName="ID_Позиции" msprop:FriendlyName="ID_Позиции" type="xs:int" />
+                  <xs:element name="ID_склада" msprop:design-time-name="d9a54aab-2a0e-4b06-8cb5-9f3eb4ded8e0" msprop:DbColumnName="ID_склада" msprop:FriendlyName="ID_склада" type="xs:int" />
+                  <xs:element name="Сотрудник_ID" msprop:design-time-name="d7b5d702-4e1b-456b-be9c-329e13d370d2" msprop:DbColumnName="Сотрудник_ID" msprop:FriendlyName="Сотрудник_ID" type="xs:int" />
+                  <xs:element name="ID_товара" msprop:design-time-name="00d4800e-40e3-425b-a609-99c1ec837bf4" msprop:DbColumnName="ID_товара" msprop:FriendlyName="ID_товара" type="xs:int" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+          </xs:choice>
+        </xs:complexType>
+        <xs:unique name="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_Должность" />
+          <xs:field xpath="Должность_ID" />
+        </xs:unique>
+        <xs:unique name="dbo_Заказ_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_Заказ" />
+          <xs:field xpath="ID_Заказа" />
+        </xs:unique>
+        <xs:unique name="dbo_Контрагент_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_Контрагент" />
+          <xs:field xpath="ID_Контрагента" />
+        </xs:unique>
+        <xs:unique name="dbo_Остаток_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_Остаток" />
+          <xs:field xpath="ID_остатка" />
+        </xs:unique>
+        <xs:unique name="dbo_Позиция_Заказа_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_Позиция_Заказа" />
+          <xs:field xpath="ID_Позиции" />
+        </xs:unique>
+        <xs:unique name="dbo_Склад_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_Склад" />
+          <xs:field xpath="ID_склада" />
+        </xs:unique>
+        <xs:unique name="dbo_Сотрудник_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_Сотрудник" />
+          <xs:field xpath="Сотрудник_ID" />
+        </xs:unique>
+        <xs:unique name="dbo_Товар_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_Товар" />
+          <xs:field xpath="ID_товара" />
+        </xs:unique>
+        <xs:keyref name="FK__Сотрудник__Должн__1273C1CD" refer="Constraint1">
+          <xs:selector xpath=".//dbo_Сотрудник" />
+          <xs:field xpath="Должность_ID" />
+        </xs:keyref>
+        <xs:keyref name="FK__Склад__Ответстве__173876EA" refer="dbo_Сотрудник_Constraint1">
+          <xs:selector xpath=".//dbo_Склад" />
+          <xs:field xpath="Ответственное_лицо" />
+        </xs:keyref>
+        <xs:keyref name="FK__Позиция_З__ID_то__24927208" refer="dbo_Товар_Constraint1">
+          <xs:selector xpath=".//dbo_Позиция_Заказа" />
+          <xs:field xpath="ID_товара" />
+        </xs:keyref>
+        <xs:keyref name="FK__Позиция_З__ID_За__239E4DCF" refer="dbo_Заказ_Constraint1">
+          <xs:selector xpath=".//dbo_Позиция_Заказа" />
+          <xs:field xpath="ID_Заказа" />
+        </xs:keyref>
+        <xs:keyref name="FK__Остаток__ID_това__20C1E124" refer="dbo_Товар_Constraint1">
+          <xs:selector xpath=".//dbo_Остаток" />
+          <xs:field xpath="ID_товара" />
+        </xs:keyref>
+        <xs:keyref name="FK__Остаток__ID_скла__1FCDBCEB" refer="dbo_Склад_Constraint1">
+          <xs:selector xpath=".//dbo_Остаток" />
+          <xs:field xpath="ID_склада" />
+        </xs:keyref>
+        <xs:keyref name="FK__Заказ__ID_склада__1CF15040" refer="dbo_Склад_Constraint1">
+          <xs:selector xpath=".//dbo_Заказ" />
+          <xs:field xpath="ID_склада" />
+        </xs:keyref>
+        <xs:keyref name="FK__Заказ__ID_Контра__1BFD2C07" refer="dbo_Контрагент_Constraint1">
+          <xs:selector xpath=".//dbo_Заказ" />
+          <xs:field xpath="ID_Контрагента" />
+        </xs:keyref>
+      </xs:element>
+    </xs:schema>
+    <АВТОМАТИЗАЦИЯ_x0020_СКЛАДА xmlns="" />
+  </Schema>
+</DataSourceView>

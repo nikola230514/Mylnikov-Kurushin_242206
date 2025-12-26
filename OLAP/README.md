@@ -1,0 +1,1 @@
+Проект создания OLAP-кубов в сервисе Microsoft Analysis Services.

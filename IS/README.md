@@ -1,0 +1,1 @@
+Проект автоматизированного заполнения базы данными тестовыми значениями в среде Microsoft SQL Server Integration Services.

@@ -1,0 +1,1 @@
+Проект web-отчетов в среде программирования Microsoft SQL Server Reporting Services.
